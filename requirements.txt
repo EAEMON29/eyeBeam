@@ -1,0 +1,2 @@
+python -m pip install ntplib requests pytz geoip2
+py -m pip install ntplib requests pytz geoip2
